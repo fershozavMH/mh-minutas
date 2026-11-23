@@ -64,5 +64,7 @@ Todas se describen en `.env.example`. Nunca se suben valores reales; en producci
 ## Más documentación
 
 - [Guía para las asistentes](docs/guia-asistentes.md)
+- [Hoja de pruebas para Daray](docs/hoja-de-pruebas.md)
+- [Lista de verificación de liberación](docs/lista-verificacion-liberacion.md)
 - [Decisiones de arquitectura](docs/decisiones.md)
 - [Cambios](CHANGELOG.md)

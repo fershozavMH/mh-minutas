@@ -2,6 +2,7 @@
 
 ## Sin liberar
 
+- Documentación: hoja de pruebas de aceptación para Daray (19 casos y plantilla de hallazgos) y lista de verificación de liberación (código, base de datos, variables, acceso, datos, despliegue y reversa).
 - Actualización de seguridad de Next.js de 16.4.2 a 16.4.6 (versión fija, sin rango). Pruebas (128) y build en verde con la nueva versión. Solo cambian `package.json` y `package-lock.json`.
 - Texto de las herramientas más limpio: al guardar un transcript se quitan los pies y enlaces que agregan Otter, Gemini y Fathom (por ejemplo «Transcribed by otter.ai», «VIEW RECORDING», la encuesta de calidad de Gemini). Si el título trae mes y día sin año («Semanal - October 15»), se sugiere esa fecha con el año de la reunión; nada cambia sin confirmar.
 - Temas sensibles ajustados: Contrataciones solo de personal (no «contratar a un proveedor»), Créditos solo para colaboradores, y tema nuevo «Negociaciones con proveedores»; «Bonos y comisiones» se mantiene. Confirmado el 28 oct 2026: las reglas de comisiones y las negociaciones con proveedores son privadas.
